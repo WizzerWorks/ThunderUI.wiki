@@ -7,6 +7,7 @@ This page provides information on how to install and use the ThunderUI, a web ba
   * [Download Source](#download-source)
   * [Setup Build Environment](#setup-build-environment)
   * [Build](#build)
+* [Local Execution](#local-execution)
 
 # Dependencies
 
@@ -68,11 +69,11 @@ $ npm run build
 
 This will update the "dist/bundle.js" package.
 
-# Run Locally
+# Local Execution
 
 To run a local copy of ThunderUI (for development purposes),
 
-1. update the host in .env.local to point to the IP address of your local device.
+1. Update the host in _**.env.local**_ to point to the IP address of your local device.
 2. Next run:
 
 ~~~~
@@ -81,5 +82,5 @@ $ npm start
 
 This will build a local version of ThunderUI (with sourcemaps) and open up a browser window pointing to this local version.
 
-Additionally, a watcher is initiated that will rebuild ThunderUI every time a change is made in the src folder.
+Additionally, a watcher is initiated that will rebuild ThunderUI every time a change is made in the **src** folder.
 Note: manual browser refresh will still be required.
