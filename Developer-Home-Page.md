@@ -4,6 +4,7 @@ This page provides information on how to install and use the ThunderUI, a web ba
 * [Dependencies](#dependencies)
 * [Build Instructions](#build-instructions)
   * [Install npm](#install-npm)
+  * [Download Source](#download-source)
 
 # Dependencies
 
