@@ -1,9 +1,13 @@
 This page provides information on how to install and use the ThunderUI, a web based interface for the Thunder application framework.
 
+# Table of Contents
+* [Dependencies](#dependencies)
+
 # Dependencies
 
 * Thunder (see **"Thunder (Desktop) Build"** from https://github.com/WizzerWorks/Thunder **README.md**)
-* npm, nodejs version 14.16.1 LTS (https://nodejs.org/en/)
+* Node.js version 14.16.1 LTS (https://nodejs.org/en/)
+* npm version 6.14.12
 
 # Build Instructions
 
