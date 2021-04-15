@@ -5,6 +5,7 @@ This page provides information on how to install and use the ThunderUI, a web ba
 * [Build Instructions](#build-instructions)
   * [Install npm](#install-npm)
   * [Download Source](#download-source)
+  * [Setup Build Environment](#setup-build-environment)
 
 # Dependencies
 
@@ -54,4 +55,12 @@ To get started run:
 ~~~~
 $ cd ThunderUI
 $ npm install
+~~~~
+
+## Build
+
+To build a release version of ThunderUI please run:
+
+~~~~
+$ npm run build
 ~~~~
