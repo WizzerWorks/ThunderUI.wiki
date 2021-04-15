@@ -46,3 +46,12 @@ Retrieve the source:
 ~~~~
 git clone git@github.com:WizzerWorks/ThunderUI.git
 ~~~~
+
+## Setup Build Environment
+
+To get started run:
+
+~~~~
+cd ThunderUI
+npm install
+~~~~
