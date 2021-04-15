@@ -25,9 +25,9 @@ These instructions are for the Ubuntu 18.04 LTS 64-bit Linux platform.
 npm is installed with Node.js. Install version 14.16.1 using the following commands.
 
 ~~~~
-sudo apt update
-curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -
-sudo apt -y install nodejs
+$ sudo apt update
+$ curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -
+$ sudo apt -y install nodejs
 ~~~~
 
 Check the versions of Node.js and npm:
@@ -44,7 +44,7 @@ $ npm -v
 Retrieve the source:
 
 ~~~~
-git clone git@github.com:WizzerWorks/ThunderUI.git
+$ git clone git@github.com:WizzerWorks/ThunderUI.git
 ~~~~
 
 ## Setup Build Environment
@@ -52,6 +52,6 @@ git clone git@github.com:WizzerWorks/ThunderUI.git
 To get started run:
 
 ~~~~
-cd ThunderUI
-npm install
+$ cd ThunderUI
+$ npm install
 ~~~~
