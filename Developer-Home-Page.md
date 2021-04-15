@@ -65,3 +65,21 @@ To build a release version of ThunderUI please run:
 ~~~~
 $ npm run build
 ~~~~
+
+This will update the "dist/bundle.js" package.
+
+# Run Locally
+
+To run a local copy of ThunderUI (for development purposes),
+
+1. update the host in .env.local to point to the IP address of your local device.
+2. Next run:
+
+~~~~
+$ npm start
+~~~~
+
+This will build a local version of ThunderUI (with sourcemaps) and open up a browser window pointing to this local version.
+
+Additionally, a watcher is initiated that will rebuild ThunderUI every time a change is made in the src folder.
+Note: manual browser refresh will still be required.
