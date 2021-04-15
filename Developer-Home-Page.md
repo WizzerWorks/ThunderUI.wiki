@@ -11,6 +11,10 @@ This page provides information on how to install and use the ThunderUI, a web ba
 * Node.js version 14.16.1 LTS (https://nodejs.org/en/)
 * npm version 6.14.12
 
+# Resources
+
+* [Install Node.js 14 on Ubuntu 20.04/18.04 & Debian 10/9](https://computingforgeeks.com/install-node-js-14-on-ubuntu-debian-linux/)
+
 # Build Instructions
 
 These instructions are for the Ubuntu 18.04 LTS 64-bit Linux platform.
